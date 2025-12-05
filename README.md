@@ -10,6 +10,11 @@ one run time dependency (numpy), and the project pretends to *be* numpy, so I ca
 simulate the problematic situation by mocking a simple graph consisting of a single
 1<->1 cycle.
 
+I chose to stay close to the real-life situation where this problem was encountered by using
+`dynamic = ["version"]` in the project metadata, but note that using `version = "0.0.0"`
+instead is exactly equivalent as far as the error message is concerned. Maybe it shouldn't be,
+but that would be a second-order goal.
+
 # Reprod
 ```
 ❯ uv add rlic                                                       
